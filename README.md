@@ -605,6 +605,8 @@ Please note a passing build status indicates all listed APIs are available since
 | [Upwork](https://developers.upwork.com/)                                                 | Freelance job board and management system                                  | `OAuth`  | Yes   | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/)                                                | US government job board                                                    | `apiKey` | Yes   | Unknown |
 | [ZipRecruiter](https://www.ziprecruiter.com/publishers)                                  | Job search app and website                                                 | `apiKey` | Yes   | Unknown |
+| [Tivrin](https://tivrin.com/openapi.json)                                                | Live direct-employer jobs, stated-salary medians, RSS/JSON feeds and MCP   | No       | Yes   | Yes     |
+
 
 **[⬆ Back to Index](#index)**
 
