@@ -383,6 +383,7 @@ Please note a passing build status indicates all listed APIs are available since
 | [IEX](https://iextrading.com/developer/)                                                         | Realtime stock data                                                           | `apiKey` | Yes   | Yes     |
 | [IEX Cloud](https://iexcloud.io/)                                                                | Realtime & Historical Stock and Market Data                                   | `apiKey` | Yes   | Yes     |
 | [IG](https://labs.ig.com/gettingstarted)                                                         | Spreadbetting and CFD Market Data                                             | `apiKey` | Yes   | Unknown |
+| [IMBA Wallet Agent API](https://api-docs.imbawallet.com) | USDT-funded virtual Visa/Mastercard cards, travel eSIMs, gift cards & KYT | `apiKey` | Yes | Yes |
 | [Plaid](https://plaid.com/)                                                                      | Connect with users’ bank accounts and access transaction data                 | `apiKey` | Yes   | Unknown |
 | [Razorpay IFSC](https://ifsc.razorpay.com/)                                                      | Indian Financial Systems Code (Bank Branch Codes)                             | No       | Yes   | Unknown |
 | [Repetiti](https://developers.repetiti.com/)                                                     | Repetiti 3d Printer Management Service, access and control 3d Printers easily | `apiKey` | Yes   | Yes     |
