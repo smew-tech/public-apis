@@ -228,6 +228,7 @@ Please note a passing build status indicates all listed APIs are available since
 | API                                                                                                          | Description                                         | Auth     | HTTPS | CORS    |
 | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- | -------- | ----- | ------- |
 | [1Forge](https://1forge.com/forex-data-api/api-documentation)                                                | Forex currency market data                          | `apiKey` | Yes   | Unknown |
+| [AllRatesToday](https://allratestoday.com/docs/)                                                             | Real-time and historical exchange rates for 160+ currencies and official central bank rates | `apiKey` | Yes   | Yes     |
 | [Currencylayer](https://currencylayer.com/documentation)                                                     | Exchange rates and currency conversion              | `apiKey` | Yes   | Unknown |
 | [Czech National Bank](https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml) | A collection of exchange rates                      | No       | Yes   | Unknown |
 | [ExchangeRate-API](https://www.exchangerate-api.com)                                                         | Free currency conversion                            | No       | Yes   | Yes     |
